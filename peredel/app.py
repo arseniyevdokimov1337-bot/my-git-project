@@ -1,4 +1,6 @@
+
 VERSION = "1.0"
+
 
 
 def calculate_total(price, quantity):
@@ -20,4 +22,7 @@ def main():
 
 
 if __name__ == "__main__":
+
     main()
+
+
