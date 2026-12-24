@@ -1,4 +1,4 @@
-VERSION = "1.1-master"
+VERSION = "1.2-merged"
 
 
 def calculate_total(price, quantity):
@@ -20,4 +20,7 @@ def main():
 
 
 if __name__ == "__main__":
+
     main()
+
+
