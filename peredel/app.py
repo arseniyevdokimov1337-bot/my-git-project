@@ -1,6 +1,4 @@
-
-VERSION = "1.1-feature"
-
+VERSION = "1.2-merged"
 
 
 def calculate_total(price, quantity):
